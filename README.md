@@ -30,5 +30,5 @@ In Target Tanks, two players face off against each other in a timed 60-second ba
 
 ## Credits
 - **Programming**: Handcrafted by Subhan, Hoshang, Dane
-- **Background Image**: AI Generated (Google Imagen 3 via Antigravity AI)
+- **Background Image**: AI Generated
 - **Audio Assets**: Standard Open Source Audio assets
